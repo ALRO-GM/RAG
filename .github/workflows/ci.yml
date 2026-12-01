@@ -58,7 +58,7 @@ jobs:
           enable-cache: true
           python-version: ${{ env.PYTHON_VERSION }}
       # The pages' pure logic is tested with `node --test` (through pytest).
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - run: uv sync
@@ -82,7 +82,7 @@ jobs:
           python-version: ${{ env.PYTHON_VERSION }}
       # The pages are ES modules without package.json in the bundle: node 22
       # detects that when checking them.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       # The bundler only needs the standard library: no project install.
